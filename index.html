@@ -20,6 +20,23 @@ label{display:block;color:#aab8c9;font-size:12px;margin:12px 0 6px}input,select{
 .bar{height:8px;border-radius:10px;background:#263447;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--green);border-radius:10px}.empty{text-align:center;color:var(--muted);padding:22px 10px;font-size:13px}
 dialog{width:min(94%,520px);border:1px solid var(--line);border-radius:20px;background:#111b28;color:var(--text);padding:18px;max-height:88vh}dialog::backdrop{background:#000a;backdrop-filter:blur(3px)}.modal-head{display:flex;justify-content:space-between;align-items:center}.close{background:none;border:0;color:var(--muted);font-size:24px}
 .notice{font-size:11px;line-height:1.5;color:var(--muted);margin-top:14px}.toolbar{display:flex;gap:8px;flex-wrap:wrap}.toolbar button{flex:1}
+
+/* Cebim modern gradient refresh — data model and local storage remain unchanged */
+:root{--bg:#0b0918;--panel:#17132a;--panel2:#241b3b;--line:#3a2c59;--muted:#aaa1c2;--text:#f8f5ff;--green:#b69cff;--red:#ff7fba;--blue:#79d9ff;--gold:#ffd27a}
+body{background:radial-gradient(ellipse at 12% -8%,#55358a 0%,transparent 38%),radial-gradient(ellipse at 100% 18%,#163b68 0%,transparent 32%),linear-gradient(160deg,#100b20 0%,#090d1a 65%,#11102a 100%)}
+.brand span{color:#c4a5ff}.top .pill{background:linear-gradient(110deg,#32204f,#172c49);border:1px solid #60478c;color:#d8c9ff}
+.hero{position:relative;overflow:hidden;background:linear-gradient(130deg,#6544a4 0%,#38265f 43%,#172b4d 100%);border:1px solid #8062b5;box-shadow:0 18px 48px #07051199,inset 0 1px #ffffff26}
+.hero:after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:-70px;top:-90px;background:#b7a0ff22;filter:blur(2px)}
+.eyebrow{color:#e1d5ff}.balance{font-size:36px;text-shadow:0 4px 22px #10071c55}.stat{background:#100d25a8;border:1px solid #ffffff20;backdrop-filter:blur(12px)}
+.actions{gap:9px}.action{background:linear-gradient(145deg,#211936,#151b31);border:1px solid #463462;box-shadow:0 8px 22px #0003;min-height:82px}.action b{color:#c3a5ff}.action:active,.btn:active{transform:scale(.98)}
+.card{background:linear-gradient(145deg,#1b1630,#13182a);border:1px solid #382d54;box-shadow:0 10px 25px #0002}.icon{background:linear-gradient(145deg,#38275c,#1c2c4b);border:1px solid #4c3b70}
+.tabs{background:#100d20eF;border-top:1px solid #3a2d56;box-shadow:0 -10px 30px #05040b66}.tab.active{color:#c5a7ff}.tab span{font-size:20px}
+.btn{background:linear-gradient(110deg,#c2a4ff,#8f9dff);color:#17102b;box-shadow:0 6px 18px #9877ff30}.btn.secondary{background:linear-gradient(140deg,#29203f,#1a233a);border:1px solid #51406e;color:#eee7ff;box-shadow:none}.btn.danger{background:linear-gradient(120deg,#652b53,#47243e);color:#ffd5e8}
+input,select{background:#100e20;border-color:#40345b}input:focus,select:focus{border-color:#b69cff;box-shadow:0 0 0 3px #b69cff20}
+.bar{background:#34294b}.bar i{background:linear-gradient(90deg,#8b6bdb,#70d5ef)}
+dialog{background:linear-gradient(145deg,#211936,#111a2e);border-color:#574477}
+@media (max-width:390px){.balance{font-size:31px}.action{font-size:11px;padding:11px 5px}}
+
 </style>
 </head>
 <body>

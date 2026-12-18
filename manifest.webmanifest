@@ -3,8 +3,8 @@
   "short_name": "Cebim",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#0b111b",
-  "theme_color": "#0b111b",
+  "background_color": "#100b20",
+  "theme_color": "#100b20",
   "description": "Cihazında yerel olarak çalışan kişisel gelir-gider takip uygulaması",
   "icons": []
 }
