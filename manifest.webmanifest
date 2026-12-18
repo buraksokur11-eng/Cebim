@@ -1,0 +1,10 @@
+{
+  "name": "Cebim - Kişisel Finans Takibi",
+  "short_name": "Cebim",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b111b",
+  "theme_color": "#0b111b",
+  "description": "Cihazında yerel olarak çalışan kişisel gelir-gider takip uygulaması",
+  "icons": []
+}
