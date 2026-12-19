@@ -9,110 +9,8 @@
 <meta name="apple-mobile-web-app-title" content="Cebim">
 <link rel="manifest" href="manifest.webmanifest">
 <title>Cebim</title>
-/* CEBIM - ROUND PREMIUM DESIGN */
-body {
-  background: radial-gradient(circle at top, #30205c 0%, #100d1d 48%, #080810 100%) !important;
-  color: #fff;
-}
 
-button {
-  border-radius: 22px !important;
-}
-
-.card,
-.panel,
-.balance-card,
-.hero,
-.stat-card,
-.summary-card {
-  border-radius: 30px !important;
-  background: linear-gradient(145deg, #292044, #171426) !important;
-  border: 1px solid rgba(255,255,255,.08) !important;
-  box-shadow: 0 12px 30px rgba(0,0,0,.22) !important;
-}
-
-input,
-select,
-textarea {
-  border-radius: 18px !important;
-}
-
-.bottom-nav,
-nav {
-  border-radius: 28px !important;
-}
-
-.icon,
-.action-icon {
-  border-radius: 50% !important;
-}
-
-* {
-  scrollbar-width: none;
-}
-  /* CEBIM PREMIUM ROUND V2 */
-body {
-  background: radial-gradient(ellipse at top, #302052 0%, #100d1b 55%, #08080e 100%) !important;
-}
-
-.hero {
-  border-radius: 34px !important;
-  padding: 28px 24px !important;
-  background: linear-gradient(145deg, #6741a3, #322052 55%, #171326) !important;
-  border: 1px solid rgba(255,255,255,.14) !important;
-  box-shadow: 0 18px 45px rgba(75,40,130,.35) !important;
-}
-
-.balance {
-  font-size: 36px !important;
-  font-weight: 800 !important;
-  letter-spacing: -1.5px !important;
-}
-
-.stats {
-  gap: 12px !important;
-  margin-top: 24px !important;
-}
-
-.stat {
-  border-radius: 22px !important;
-  padding: 16px 13px !important;
-  background: rgba(255,255,255,.10) !important;
-  border: 1px solid rgba(255,255,255,.09) !important;
-}
-
-.actions {
-  gap: 14px !important;
-}
-
-.actions button,
-.actions .btn {
-  border-radius: 24px !important;
-  min-height: 58px !important;
-}
-
-.panel,
-.card,
-.summary-card {
-  border-radius: 28px !important;
-}
-
-input, select, textarea {
-  border-radius: 18px !important;
-}
-
-button {
-  transition: transform .2s ease, opacity .2s ease;
-}
-
-button:active {
-  transform: scale(.96);
-}
-
-nav,
-.bottom-nav {
-  border-radius: 28px !important;
-}<style>
+  <style>
 :root{color-scheme:dark;--bg:#0b111b;--panel:#121c29;--panel2:#182434;--line:#263447;--muted:#91a0b3;--text:#f4f7fb;--green:#62d6a0;--red:#ff7e86;--blue:#82b8ff;--gold:#f4c76b}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#142236 0%,var(--bg) 55%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) 0 calc(88px + env(safe-area-inset-bottom))}
 button,input,select{font:inherit}button{cursor:pointer}.wrap{max-width:720px;margin:auto;padding:18px 16px 30px}.top{display:flex;align-items:center;justify-content:space-between;margin:8px 0 20px}.brand{font-size:23px;font-weight:800;letter-spacing:.2px}.brand span{color:var(--green)}.date{color:var(--muted);font-size:12px}.hero{background:linear-gradient(135deg,#1a2b3e,#111b29 72%);border:1px solid #2a3d52;border-radius:22px;padding:20px;box-shadow:0 16px 38px #0004}.eyebrow{font-size:11px;color:#a8b7c9;letter-spacing:1px;text-transform:uppercase}.balance{font-size:34px;font-weight:800;margin:7px 0 18px;letter-spacing:-1px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{background:#0b1420a8;border:1px solid #ffffff10;border-radius:15px;padding:12px}.stat small{display:block;color:var(--muted);font-size:12px;margin-bottom:6px}.stat strong{font-size:18px}.green{color:var(--green)}.red{color:var(--red)}.blue{color:var(--blue)}
@@ -140,7 +38,35 @@ input,select{background:#100e20;border-color:#40345b}input:focus,select:focus{bo
 dialog{background:linear-gradient(145deg,#211936,#111a2e);border-color:#574477}
 @media (max-width:390px){.balance{font-size:31px}.action{font-size:11px;padding:11px 5px}}
 
-</style>
+/* CEBIM ROUND PREMIUM */
+body {
+  background: radial-gradient(ellipse at top, #302052 0%, #100d1b 55%, #08080e 100%) !important;
+  color: #fff;
+}
+.hero {
+  border-radius: 34px !important;
+  padding: 28px 24px !important;
+  background: linear-gradient(145deg, #6741a3, #322052 55%, #171326) !important;
+  border: 1px solid rgba(255,255,255,.14) !important;
+  box-shadow: 0 18px 45px rgba(75,40,130,.35) !important;
+}
+.balance {
+  font-size: 36px !important;
+  font-weight: 800 !important;
+}
+.stat, .panel, .card, .summary-card {
+  border-radius: 28px !important;
+}
+.stat {
+  background: rgba(255,255,255,.10) !important;
+}
+button, input, select, textarea {
+  border-radius: 20px !important;
+}
+button:active {
+  transform: scale(.96);
+}
+  </style>
 </head>
 <body>
 <div class="wrap">
